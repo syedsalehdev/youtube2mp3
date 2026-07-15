@@ -1,0 +1,30 @@
+# Downloaded audio
+output/*.mp3
+*.mp3
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDEs
+.idea/
+.vscode/
+
+# Operating systems
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary download files
+*.tmp
+*.log
+*.part
+*.ytdl
+
+# Preserve output folder
+!output/.gitkeep
