@@ -4,7 +4,7 @@ A Python command-line tool that retrieves the highest-quality available audio st
 
 ## Features
 
-- Convert a single YouTube URL to MP3
+- Convert a single YouTube URL to MP3 
 - Process multiple URLs from a text file
 - Choose 128, 192, 256, or 320 kbps
 - Retrieve the best available audio stream
